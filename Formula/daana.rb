@@ -18,8 +18,8 @@ class Daana < Formula
 
   desc "Command-line interface for the Daana platform"
   homepage "https://daana.dev"
-  url "https://github.com/daana-code/daana/releases/download/v1.0.0-rc.6/daana-cli_1.0.0-rc.6_darwin_arm64.tar.gz"
-  sha256 "1c5e7d5f5dd0d88c7579a244c8e4608255245eb9b58f75409fe059bdb3330d71"
+  url "https://github.com/daana-code/daana/releases/download/v1.0.0-rc.8/daana-cli_1.0.0-rc.8_darwin_arm64.tar.gz"
+  sha256 "28adca3691f7fb200b59304dff27c7b3949feb832ee909bc29d5241a258e29d3"
   license :cannot_represent
 
   on_macos do
@@ -28,13 +28,13 @@ class Daana < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/daana-code/daana/releases/download/v1.0.0-rc.6/daana-cli_1.0.0-rc.6_linux_arm64.tar.gz"
-      sha256 "f32d6cd32a05f22068ee508065e2a95ba1b4b9f8e6a451968ff4bae117ea110b"
+      url "https://github.com/daana-code/daana/releases/download/v1.0.0-rc.8/daana-cli_1.0.0-rc.8_linux_arm64.tar.gz"
+      sha256 "ad8aec191ee045d6a182c5aaa9e9ebb2bdc96bbcd3caf7ccf082b462a1edb9c5"
     end
 
     on_intel do
-      url "https://github.com/daana-code/daana/releases/download/v1.0.0-rc.6/daana-cli_1.0.0-rc.6_linux_amd64.tar.gz"
-      sha256 "c4b30146f75e3b109223e3d5e34d84557ebb500cdbb624dae50045569a408aab"
+      url "https://github.com/daana-code/daana/releases/download/v1.0.0-rc.8/daana-cli_1.0.0-rc.8_linux_amd64.tar.gz"
+      sha256 "391b89027d7725e3b9a180b241048564a38871b0e5a634e03a64d395fbe9dfbc"
       depends_on GlibcRequirement
     end
   end
